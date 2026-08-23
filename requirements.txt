@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pandas
+polars
+duckdb
+language-tool-python
+pyspellchecker
+requests
+pyarrow
+numpy
